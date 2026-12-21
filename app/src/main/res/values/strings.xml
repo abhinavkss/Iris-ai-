@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">IRIS AI</string>
+    <string name="nav_core">Core</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_hub">Hub</string>
+    <string name="nav_settings">Settings</string>
+    <string name="status_standby">STANDBY</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_thinking">PROCESSING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="status_wake_arming">WAKE MODE</string>
+    <string name="cd_iris_avatar">IRIS AI holographic female avatar</string>
+    <string name="cd_mic_button">Activate voice microphone</string>
+    <string name="cd_stop_button">Stop listening or speaking</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_speak_message">Read response aloud</string>
+    <string name="cd_copy_message">Copy message</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_clear_chat">Clear chat history</string>
+    <string name="confirm_call_title">Confirm Phone Call</string>
+    <string name="confirm_sms_title">Confirm Message</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="iris_void">#FF040B14</color>
+    <color name="iris_cyan">#FF00F0FF</color>
+    <color name="iris_blue">#FF2979FF</color>
+    <color name="iris_surface">#FF091626</color>
+</resources>

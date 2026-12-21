@@ -1,0 +1,6 @@
+{
+  "name": "IRIS AI",
+  "description": "Futuristic JARVIS-inspired AI assistant with an animated holographic avatar, multilingual voice control, local memory, and safe Android phone actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
